@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title id="page-title">Happy Birthday Sakshi ✨👑</title>
+  <title id="page-title">Happy Birthday Queen 🌕✨</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Great+Vibes&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -14,45 +14,53 @@
   <canvas id="space-canvas"></canvas>
   <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
 
+  <!-- LIVE THEME SWITCHER PILL (SHOWN ON VAULT SCREEN) -->
   <div class="theme-switcher-bar" id="theme-bar" title="Switch Theme">
-    <span class="theme-label-tag" id="theme-name">Cosmic Blue</span>
-    <button type="button" class="theme-dot" data-theme="lunarRose" style="background:linear-gradient(135deg,#ff4d88,#121733);" title="Lunar Rose & Moonlight"></button>
-    <button type="button" class="theme-dot active" data-theme="cosmicBlue" style="background:linear-gradient(135deg,#38bdf8,#061129);" title="Cosmic Blue & Diamond"></button>
-    <button type="button" class="theme-dot" data-theme="nebulaViolet" style="background:linear-gradient(135deg,#c084fc,#1b0933);" title="Nebula Gold & Amethyst"></button>
-    <button type="button" class="theme-dot" data-theme="auroraEmerald" style="background:linear-gradient(135deg,#34d399,#051c17);" title="Aurora Mint & Starlight"></button>
+    <span class="theme-label-tag" id="theme-name">Lunar Rose</span>
+    <button type="button" class="theme-dot active" data-theme="lunarRose" style="background:linear-gradient(135deg,#ff4d88,#121733);" title="Lunar Rose & Moonlight"></button>
+    <button type="button" class="theme-dot" data-theme="cosmicBlue" style="background:linear-gradient(135deg,#38bdf8,#061129);" title="Deep Cosmos & Diamond"></button>
+    <button type="button" class="theme-dot" data-theme="nebulaViolet" style="background:linear-gradient(135deg,#c084fc,#1b0933);" title="Nebula Amethyst & Gold"></button>
+    <button type="button" class="theme-dot" data-theme="auroraEmerald" style="background:linear-gradient(135deg,#34d399,#051c17);" title="Aurora Emerald & Starlight"></button>
     <button type="button" class="fw-toggle-btn active" id="fw-toggle-btn" title="Toggle Background Fireworks" aria-label="Toggle Background Fireworks" aria-pressed="true">🎆</button>
   </div>
 
+  <!-- FLOATING GLOWING EMOJIS (BACKGROUND LAYER) -->
   <div id="glow-emojis-layer" aria-hidden="true"></div>
+
+  <!-- SPEECH BUBBLES & 3D PHOTO CAPTIONS -->
   <div id="bubbles-layer"></div>
   <div id="photo-captions-layer"></div>
+
+  <!-- FULL-SCREEN HERO BACKGROUND BLUR (FADES SMOOTHLY ON SCROLL) -->
   <div id="hero-bg-blur" class="hidden" aria-hidden="true"></div>
 
+  <!-- ULTRA-REALISTIC 3D BLACK & GOLD VELVET THEATER CURTAINS -->
   <div id="curtain-golden-reveal-glow" class="curtain-golden-reveal-glow" aria-hidden="true"></div>
   <section id="curtain-stage" class="curtain-stage" role="button" tabindex="0" aria-label="Tap to open royal curtains">
     <canvas id="curtain-3d-canvas" aria-hidden="true"></canvas>
     <div class="curtain-center-crest">
-      <span class="curtain-badge" id="curtain-badge">BIRTHDAY COUNTDOWN</span>
-      <h1 class="curtain-heading" id="curtain-title">Happy Birthday Countdown 👑</h1>
-      <p class="curtain-sub" id="curtain-sub">A special birthday surprise is waiting behind the curtains</p>
+      <span class="curtain-badge" id="curtain-badge">ROYAL PREMIERE • BIRTHDAY COUNTDOWN</span>
+      <h1 class="curtain-heading" id="curtain-title">The Queen's Celebration</h1>
+      <p class="curtain-sub" id="curtain-sub">Every second leading up to your magic moment</p>
       <div class="curtain-countdown-row">
         <div class="curtain-cd-box"><strong id="cd-days">00</strong><span>Days</span></div>
         <div class="curtain-cd-box"><strong id="cd-hours">00</strong><span>Hours</span></div>
         <div class="curtain-cd-box"><strong id="cd-mins">00</strong><span>Minutes</span></div>
         <div class="curtain-cd-box"><strong id="cd-secs">00</strong><span>Seconds</span></div>
       </div>
-      <div class="curtain-open-cta" id="curtain-cta">✨ Tap To Open Curtains ✨</div>
+      <div class="curtain-open-cta" id="curtain-cta">✨ Tap Anywhere To Open Curtains ✨</div>
     </div>
   </section>
 
+  <!-- CIRCULAR LUNAR IRIS VAULT GATE -->
   <section id="vault-overlay" class="vault-screen">
     <div class="vault-medallion" id="vault-box">
-      <span class="kicker" id="v-kicker">BIRTHDAY ACCESS</span>
-      <h1 id="v-title">Secret Passcode</h1>
-      <p id="v-sub">Enter our passcode to unlock your birthday surprise.</p>
+      <span class="kicker" id="v-kicker">LUNAR ORBIT 3D // VIP</span>
+      <h1 id="v-title">Moonlight Gala</h1>
+      <p id="v-sub">Enter our secret passcode to step into space.</p>
       <form id="v-form" class="vault-form">
         <input type="password" id="v-input" autocomplete="off" placeholder="Passcode..." required />
-        <button type="submit" id="v-btn" class="btn-ruby">Unlock Celebration ✨</button>
+        <button type="submit" id="v-btn" class="btn-ruby">Enter Cosmos ✨</button>
       </form>
       <p id="v-err" class="err-txt"></p>
       <button type="button" id="v-hint-btn" class="link-btn">Need a hint?</button>
@@ -60,6 +68,7 @@
     </div>
   </section>
 
+  <!-- POST-VAULT FULL-SCREEN FROSTED GLASS LOADING OVERLAY -->
   <div id="loading-screen" class="hidden" role="status" aria-live="polite">
     <div class="glass-plate">
       <span class="loading-kicker" id="loading-kicker">UNLOCKING COSMOS</span>
@@ -67,7 +76,9 @@
     </div>
   </div>
 
+  <!-- MAIN FLOATING HUD -->
   <main id="hud-layer" class="hud-main hidden">
+    <!-- Hero -->
     <header class="hud-section hero-hud hero-golden-stage" id="hero-golden-stage">
       <div class="hero-glass-panel">
         <p class="intro-line-1 intro-seq-item" id="intro-line-1"></p>
@@ -79,6 +90,7 @@
       </div>
     </header>
 
+    <!-- Live Counter -->
     <section class="hud-section align-left" id="counter-sec">
       <div class="open-block">
         <h2 class="sec-title" id="c-title">Seconds You've Made The World Brighter</h2>
@@ -92,8 +104,10 @@
       </div>
     </section>
 
+    <!-- Cutout #1 Trigger Zone -->
     <div class="cutout-zone" data-cutout-idx="0"></div>
 
+    <!-- Ultra-Realistic 3D Birthday Cake & Dual Candle Blowing Interaction -->
     <section class="hud-section cake-hero-zone" id="cake-hero-zone">
       <div>
         <span class="kicker">BIRTHDAY WISH</span>
@@ -127,6 +141,7 @@
       </div>
     </section>
 
+    <!-- 6-Photo 3D Orbital Scroll Zones -->
     <section class="hud-section align-left" style="padding-bottom:1rem;">
       <div class="open-block">
         <h2 class="sec-title" id="p-title">From Small Age to Till Now 📸</h2>
@@ -136,8 +151,10 @@
 
     <div id="photo-zones"></div>
 
+    <!-- Cutout #2 Trigger Zone -->
     <div class="cutout-zone" data-cutout-idx="1"></div>
 
+    <!-- Future Promise -->
     <section class="hud-section align-center">
       <div class="open-block" id="promise-box">
         <span class="kicker">CHAPTER NEXT</span>
@@ -146,20 +163,24 @@
       </div>
     </section>
 
+    <!-- Flip Cards -->
     <section class="hud-section align-center">
       <h2 class="sec-title" id="r-title">Why Everyone Loves You 💖</h2>
       <p class="sec-sub" id="r-sub"></p>
       <div class="flip-grid" id="flip-grid"></div>
     </section>
 
+    <!-- Cutout #3 Trigger Zone -->
     <div class="cutout-zone" data-cutout-idx="2"></div>
 
+    <!-- 2 Special Notes -->
     <section class="hud-section align-center">
       <h2 class="sec-title" id="n-title">Special Secret Notes 💌</h2>
       <p class="sec-sub" id="n-sub"></p>
       <div class="notes-grid" id="notes-grid"></div>
     </section>
 
+    <!-- Interactive 3D Origami Pocket Envelope & Tri-Fold Letter -->
     <section class="hud-section align-center">
       <h2 class="sec-title" id="l-title">A Special Letter For You</h2>
       <div class="luxury-envelope-section" id="luxury-envelope-section">
@@ -168,7 +189,7 @@
             <div class="envelope-inner-liner"></div>
             <div class="envelope-stamp" aria-hidden="true">
               <span>👑</span>
-              <span>02•11</span>
+              <span>08•15</span>
             </div>
             <div class="envelope-pocket-slip" aria-hidden="true">
               <div class="envelope-pocket-slip-line"></div>
@@ -182,13 +203,13 @@
               <span class="wax-seal-monogram" id="wax-seal-monogram">♛</span>
             </button>
             <div class="envelope-closed-front-info">
-              <span class="envelope-for-tag" id="envelope-recipient-label">PRIVATE KEEPSAKE FOR SAKSHI</span>
+              <span class="envelope-for-tag" id="envelope-recipient-label">PRIVATE KEEPSAKE</span>
               <span class="wax-seal-prompt" id="wax-seal-prompt">Tap the wax seal to break it</span>
             </div>
           </div>
 
           <article class="sealed-letter-card" id="sealed-letter-card" aria-live="polite">
-            <div class="sealed-letter-crest" id="sealed-letter-crest">ROYAL EDITION • PERSONAL KEEPSAKE</div>
+            <div class="sealed-letter-crest" id="sealed-letter-crest">PRIVATE EDITION • PERSONAL LETTER</div>
             <h3 class="sealed-letter-greeting letter-reveal-line" id="sealed-letter-greeting"></h3>
             <div id="sealed-letter-paragraphs"></div>
             <p class="sealed-letter-signoff letter-reveal-line" id="sealed-letter-signoff"></p>
@@ -199,21 +220,23 @@
       </div>
     </section>
 
+    <!-- Grand Finale After Letter -->
     <section class="hud-section queen-finale-stage" id="queen-finale-stage">
       <div class="magical-queen-overlay">
-        <span class="kicker" id="queen-kicker">GRAND FINALE • FOREVER ICON ✨</span>
+        <span class="kicker" id="queen-kicker">GRAND FINALE • FOREVER ICON</span>
         <h2 class="magical-queen-title" id="queen-title">Happy Birthday Queen 👑</h2>
         <p class="magical-queen-sub" id="queen-message"></p>
       </div>
     </section>
   </main>
 
+  <!-- Minimal Audio & Print Dock (Shown on Vault Screen) -->
   <div id="dock" class="dock">
     <div class="dock-meta">
       <span>🎵</span>
       <div>
-        <div class="dock-title" id="dock-song">Play music</div>
-        <div class="dock-sub" id="dock-artist"></div>
+        <div class="dock-title" id="dock-song">Birthday Vibe</div>
+        <div class="dock-sub" id="dock-artist">For You</div>
       </div>
     </div>
     <div class="dock-actions">
@@ -222,8 +245,10 @@
     </div>
   </div>
 
+  <!-- Dedicated Print Keepsake Layout -->
   <section id="print-keepsake-sheet" aria-label="Printable Birthday Keepsake"></section>
 
+  <!-- Modal -->
   <div id="modal" class="modal-wrap hidden">
     <div class="modal-card">
       <div id="modal-body"></div>
@@ -239,6 +264,7 @@
       document.write('<script src="https://unpkg.com/three@0.160.0/build/three.min.js"><\/script>');
     }
   </script>
+
   <script src="app.js"></script>
 </body>
 </html>

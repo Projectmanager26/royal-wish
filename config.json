@@ -27,9 +27,7 @@
     "kicker": "BIRTHDAY ACCESS",
     "title": "Secret Passcode",
     "subtitle": "Enter our passcode to unlock your birthday surprise.",
-    "passcodes": [
-      "1102"
-    ],
+    "passcodes": ["1102"],
     "placeholder": "Passcode...",
     "button": "Unlock Celebration ✨",
     "hintBtn": "Need a hint?",
@@ -42,7 +40,7 @@
     "enabled": true,
     "title": "Play music",
     "artist": "",
-    "file": "assets/music/song.wav",
+    "file": "assets/music/song.mp3",
     "fallbackSynth": true,
     "playLabel": "Play",
     "pauseLabel": "Pause"
@@ -62,12 +60,7 @@
     "title": "Seconds You've Made The World Brighter",
     "subtitle": "Every single moment since you arrived",
     "birthDateISO": "2005-02-11T00:00:00",
-    "labels": {
-      "days": "Days",
-      "hours": "Hours",
-      "minutes": "Minutes",
-      "seconds": "Seconds"
-    }
+    "labels": { "days": "Days", "hours": "Hours", "minutes": "Minutes", "seconds": "Seconds" }
   },
   "cake": {
     "title": "Make a Birthday Wish 🎂",
@@ -75,104 +68,20 @@
     "wishTitle": "Your Wish Has Been Sent to the Stars. ✨"
   },
   "cutouts": [
-    {
-      "enabled": true,
-      "image": "assets/cutouts/c1.png",
-      "emoji": "👑",
-      "entranceAnim": "comet-tail",
-      "message": "Birthday Queen Arrived! 👑",
-      "ringPos": {
-        "x": -13.0,
-        "y": 8.5,
-        "z": -26,
-        "rot": 0.14
-      }
-    },
-    {
-      "enabled": true,
-      "image": "assets/cutouts/c2.png",
-      "emoji": "🥳",
-      "entranceAnim": "crown-drop",
-      "message": "Pure Sunshine Energy ☀️",
-      "ringPos": {
-        "x": 0.0,
-        "y": -9.5,
-        "z": -26,
-        "rot": -0.06
-      }
-    },
-    {
-      "enabled": true,
-      "image": "assets/cutouts/c3.png",
-      "emoji": "💖",
-      "entranceAnim": "ribbon-twist",
-      "message": "Bestie For Life 💖",
-      "ringPos": {
-        "x": 13.0,
-        "y": 8.5,
-        "z": -26,
-        "rot": -0.14
-      }
-    }
+    { "enabled": true, "image": "assets/cutouts/c1.png", "emoji": "👑", "entranceAnim": "comet-tail", "message": "Birthday Queen Arrived! 👑", "ringPos": { "x": -13.0, "y": 8.5, "z": -26, "rot": 0.14 } },
+    { "enabled": true, "image": "assets/cutouts/c2.png", "emoji": "🥳", "entranceAnim": "crown-drop", "message": "Pure Sunshine Energy ☀️", "ringPos": { "x": 0.0, "y": -9.5, "z": -26, "rot": -0.06 } },
+    { "enabled": true, "image": "assets/cutouts/c3.png", "emoji": "💖", "entranceAnim": "ribbon-twist", "message": "Bestie For Life 💖", "ringPos": { "x": 13.0, "y": 8.5, "z": -26, "rot": -0.14 } }
   ],
   "photos": {
     "title": "From Small Age to Till Now 📸",
     "subtitle": "Scroll through your favorite memories from small age to till now.",
     "items": [
-      {
-        "image": "assets/photos/p1.jpg",
-        "isPng": false,
-        "era": "01 • TINY KID",
-        "color": "#ff4d88",
-        "emoji": "🍼",
-        "caption": "Where The Cuteness Started",
-        "story": "Tiny cheeks and big curiosity from day one."
-      },
-      {
-        "image": "assets/photos/p2.jpg",
-        "isPng": false,
-        "era": "02 • CHILDHOOD",
-        "color": "#ffe4b5",
-        "emoji": "🧸",
-        "caption": "Pure Mischief & Smiles",
-        "story": "Endless energy and the brightest smile in every room."
-      },
-      {
-        "image": "assets/photos/p3.jpg",
-        "isPng": false,
-        "era": "03 • SCHOOL DAYS",
-        "color": "#38bdf8",
-        "emoji": "🎒",
-        "caption": "Growing Up Fast",
-        "story": "Backpacks, big dreams, and becoming everyone's favorite."
-      },
-      {
-        "image": "assets/photos/p4.jpg",
-        "isPng": false,
-        "era": "04 • TEEN YEARS",
-        "color": "#c084fc",
-        "emoji": "🎧",
-        "caption": "Finding Your Spark",
-        "story": "Inside jokes, playlists, and unforgettable chapters."
-      },
-      {
-        "image": "assets/photos/p5.jpg",
-        "isPng": false,
-        "era": "05 • GLOW-UP",
-        "color": "#ff758f",
-        "emoji": "✨",
-        "caption": "Effortless Confidence",
-        "story": "Stepping into every room with grace and joy."
-      },
-      {
-        "image": "assets/photos/p6.jpg",
-        "isPng": false,
-        "era": "06 • TILL NOW",
-        "color": "#ff4d88",
-        "emoji": "👑",
-        "caption": "Today's Birthday Star",
-        "story": "Look how far you've come—and the best is still ahead!"
-      }
+      { "image": "assets/photos/p1.jpg", "isPng": false, "era": "01 • TINY KID", "color": "#ff4d88", "emoji": "🍼", "caption": "Where The Cuteness Started", "story": "Tiny cheeks and big curiosity from day one." },
+      { "image": "assets/photos/p2.jpg", "isPng": false, "era": "02 • CHILDHOOD", "color": "#ffe4b5", "emoji": "🧸", "caption": "Pure Mischief & Smiles", "story": "Endless energy and the brightest smile in every room." },
+      { "image": "assets/photos/p3.jpg", "isPng": false, "era": "03 • SCHOOL DAYS", "color": "#38bdf8", "emoji": "🎒", "caption": "Growing Up Fast", "story": "Backpacks, big dreams, and becoming everyone's favorite." },
+      { "image": "assets/photos/p4.jpg", "isPng": false, "era": "04 • TEEN YEARS", "color": "#c084fc", "emoji": "🎧", "caption": "Finding Your Spark", "story": "Inside jokes, playlists, and unforgettable chapters." },
+      { "image": "assets/photos/p5.jpg", "isPng": false, "era": "05 • GLOW-UP", "color": "#ff758f", "emoji": "✨", "caption": "Effortless Confidence", "story": "Stepping into every room with grace and joy." },
+      { "image": "assets/photos/p6.jpg", "isPng": false, "era": "06 • TILL NOW", "color": "#ff4d88", "emoji": "👑", "caption": "Today's Birthday Star", "story": "Look how far you've come—and the best is still ahead!" }
     ],
     "nextCard": {
       "enabled": true,
@@ -184,26 +93,10 @@
     "title": "Why Everyone Loves You 💖",
     "subtitle": "Tap each card to flip it over",
     "items": [
-      {
-        "num": "01",
-        "front": "Pure Heart",
-        "back": "You show up wholeheartedly and make people feel genuinely valued."
-      },
-      {
-        "num": "02",
-        "front": "Bright Laugh",
-        "back": "Your laugh changes the mood of any room in seconds."
-      },
-      {
-        "num": "03",
-        "front": "Bold Spirit",
-        "back": "You chase what you want with courage and heart."
-      },
-      {
-        "num": "04",
-        "front": "True Loyalty",
-        "back": "Having you in my corner is a gift I never take for granted."
-      }
+      { "num": "01", "front": "Pure Heart", "back": "You show up wholeheartedly and make people feel genuinely valued." },
+      { "num": "02", "front": "Bright Laugh", "back": "Your laugh changes the mood of any room in seconds." },
+      { "num": "03", "front": "Bold Spirit", "back": "You chase what you want with courage and heart." },
+      { "num": "04", "front": "True Loyalty", "back": "Having you in my corner is a gift I never take for granted." }
     ]
   },
   "notes": {
@@ -211,18 +104,8 @@
     "subtitle": "Two notes saved just for you—tap to open!",
     "closeText": "Close Note ✨",
     "items": [
-      {
-        "label": "Open When You Need Confidence",
-        "tag": "CONFIDENCE NOTE 🔥",
-        "title": "You Are Unstoppable",
-        "message": "Whenever doubt shows up, remember every challenge you've already crushed. You are brilliant, kind, and capable of achieving anything!"
-      },
-      {
-        "label": "Open At Midnight Tonight",
-        "tag": "MIDNIGHT WISH ✨",
-        "title": "My Biggest Wish For You",
-        "message": "May this year bring you peace, unexpected blessings, belly laughs, and people who celebrate you every single day. Happy Birthday!"
-      }
+      { "label": "Open When You Need Confidence", "tag": "CONFIDENCE NOTE 🔥", "title": "You Are Unstoppable", "message": "Whenever doubt shows up, remember every challenge you've already crushed. You are brilliant, kind, and capable of achieving anything!" },
+      { "label": "Open At Midnight Tonight", "tag": "MIDNIGHT WISH ✨", "title": "My Biggest Wish For You", "message": "May this year bring you peace, unexpected blessings, belly laughs, and people who celebrate you every single day. Happy Birthday!" }
     ]
   },
   "envelope": {

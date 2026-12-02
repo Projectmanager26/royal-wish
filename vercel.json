@@ -1,0 +1,7 @@
+{
+  "regions": ["bom1"],
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/:slug", "destination": "/wish.html" }
+  ]
+}

@@ -40,8 +40,8 @@
   },
   "music": {
     "enabled": true,
-    "title": "Happy Birthday Melody (Demo)",
-    "artist": "Demo Track",
+    "title": "Play music",
+    "artist": "",
     "file": "assets/music/song.wav",
     "fallbackSynth": true,
     "playLabel": "Play",
